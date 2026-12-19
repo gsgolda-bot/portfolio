@@ -1,196 +1,234 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta property="og:title" content="Golda Stephe's Personal Portfolio">
-  <meta property="og:description" content="Explore Golda Stephe's projects in IoT, VLSI, embedded systems and software development.">
-  <meta property="og:type" content="website">
-  <meta name="twitter:title" content="Golda Stephe's Personal Portfolio">
-  <title>Golda Stephe's Personal Portfolio</title>
-  <meta name="description" content="Portfolio of Golda Stephe, an ECE student from Chennai exploring VLSI, full stack development and software engineering.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@300;400;500;700&family=Oswald:wght@500;600;700&family=Outfit:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golda Stephe G S | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="fx"></canvas>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav class="nav" id="nav">
-    <div class="wrap nav-in">
-      <a href="#home" class="logo">Stephe<span>.</span></a>
-      <ul class="menu" id="menu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="burger" onclick="toggleMenu()" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+<nav class="nav"><a href="#home" class="logo">Stephe.</a>
+  <ul class="menu" id="menu">
+    <li><button class="mode" id="mode" aria-label="Switch light or dark theme">
+<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g></svg>
+<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+</button></li>
+    <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#journey">Journey</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+  <button class="burger" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button></nav>
+
+<header id="home" class="sec hero"><div class="hwrap">
+  <h1 class="pf">Portfolio</h1>
+  <div class="pfrow"><i class="ln"></i><span class="yr">2026</span></div>
+  <div class="idcard"><span class="sp s1"></span><span class="sp s2"></span>
+    <div class="idph" id="frame"><img src="me.jpg" alt="Golda Stephe">
+<!-- BOW START -->
+<svg class="bow" viewBox="0 0 512 420"
+     xmlns="http://www.w3.org/2000/svg"
+     aria-hidden="true">
+  <!-- Main bow loops -->
+<linearGradient id="bowLoop" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#BD8967"/>
+  <stop offset="45%" stop-color="#966448"/>
+  <stop offset="100%" stop-color="#70452F"/>
+</linearGradient>
+
+<!-- Ribbon tails -->
+<linearGradient id="bowTail" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#B17B59"/>
+  <stop offset="55%" stop-color="#86573D"/>
+  <stop offset="100%" stop-color="#603D2B"/>
+</linearGradient>
+
+<!-- Centre knot -->
+<linearGradient id="bowKnot" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#B17D5C"/>
+  <stop offset="50%" stop-color="#815339"/>
+  <stop offset="100%" stop-color="#583625"/>
+</linearGradient>
+
+<!-- Soft shine -->
+<linearGradient id="bowShine" x1="0" y1="0" x2="0.8" y2="1">
+  <stop offset="0%" stop-color="#E0B18D" stop-opacity=".65"/>
+  <stop offset="100%" stop-color="#E0B18D" stop-opacity="0"/>
+</linearGradient>
+  <!-- Soft shadow -->
+  <ellipse cx="256" cy="340" rx="185" ry="22"
+           fill="#321b13" opacity=".22"
+           filter="url(#bowShadow)"/>
+  <!-- Left ribbon tail -->
+  <path d="
+    M228 205
+    C200 235 150 290 78 358
+    Q67 369 85 367
+    Q120 366 151 351
+    L190 411
+    Q201 427 207 403
+    L260 237
+    Z"
+    fill="url(#bowTail)"
+    stroke="#633a29" stroke-width="3"/>
+  <!-- Right ribbon tail -->
+  <path d="
+    M284 205
+    C312 235 362 290 434 358
+    Q445 369 427 367
+    Q392 366 361 351
+    L322 411
+    Q311 427 305 403
+    L252 237
+    Z"
+    fill="url(#bowTail)"
+    stroke="#633a29" stroke-width="3"/>
+  <!-- Tail highlights -->
+  <path d="M230 228 Q185 292 105 357"
+        fill="none" stroke="#d9a27d"
+        stroke-width="5" opacity=".35"
+        stroke-linecap="round"/>
+  <path d="M282 228 Q327 292 407 357"
+        fill="none" stroke="#d9a27d"
+        stroke-width="5" opacity=".35"
+        stroke-linecap="round"/>
+  <!-- Left bow loop -->
+  <path d="
+    M249 190
+    C218 145 147 70 91 67
+    C43 64 30 115 29 174
+    C27 234 49 275 91 282
+    C132 288 180 258 226 222
+    Q244 210 249 190 Z"
+    fill="url(#bowLoop)"
+    stroke="#673c2a" stroke-width="3"/>
+  <!-- Right bow loop -->
+  <path d="
+    M263 190
+    C294 145 365 70 421 67
+    C469 64 482 115 483 174
+    C485 234 463 275 421 282
+    C380 288 332 258 286 222
+    Q268 210 263 190 Z"
+    fill="url(#bowLoop)"
+    stroke="#673c2a" stroke-width="3"/>
+  <!-- Left loop inner folds -->
+  <path d="
+    M239 187
+    C194 137 123 119 104 143
+    C85 166 140 196 222 213
+    C184 204 125 226 91 253
+    C65 273 83 289 121 278
+    C169 264 210 230 244 213 Z"
+    fill="#603522" opacity=".58"/>
+  <!-- Right loop inner folds -->
+  <path d="
+    M273 187
+    C318 137 389 119 408 143
+    C427 166 372 196 290 213
+    C328 204 387 226 421 253
+    C447 273 429 289 391 278
+    C343 264 302 230 268 213 Z"
+    fill="#603522" opacity=".58"/>
+  <!-- Loop highlights -->
+  <path d="
+    M45 143
+    C52 92 104 81 157 108
+    C185 122 213 147 232 170"
+    fill="none" stroke="url(#bowShine)"
+    stroke-width="8" stroke-linecap="round"/>
+  <path d="
+    M467 143
+    C460 92 408 81 355 108
+    C327 122 299 147 280 170"
+    fill="none" stroke="url(#bowShine)"
+    stroke-width="8" stroke-linecap="round"/>
+  <!-- Central knot -->
+  <path d="
+    M230 146
+    Q230 128 253 128
+    L259 128
+    Q282 128 282 151
+    L282 213
+    Q282 242 256 242
+    L250 242
+    Q224 242 224 216
+    L224 151 Z"
+    fill="url(#bowKnot)"
+    stroke="#603724" stroke-width="4"/>
+  <!-- Knot highlight -->
+  <path d="M238 146 Q256 137 273 146"
+        fill="none" stroke="#e2b18d"
+        stroke-width="4" opacity=".6"
+        stroke-linecap="round"/>
+  <!-- Knot soft side shading -->
+  <path d="M232 159 Q226 192 236 222"
+        fill="none" stroke="#5b3323"
+        stroke-width="5" opacity=".35"
+        stroke-linecap="round"/>
+ </svg>
+ <!-- BOW END -->
+
+
+  </div>
+    <div class="idr">
+      <h2>Golda Stephe G S</h2>
+      <p class="role">Second year engineering student</p>
+      <p class="intro">Driven by curiosity about what technology can achieve, I turn ideas into creative solutions across the worlds of hardware and software.</p>
     </div>
-  </nav>
-
-  <!-- ===== HOME ===== -->
-  <header id="home" class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
-        <span class="label soft">Portfolio · 2026</span>
-        <span class="hello">Hello, I'm</span>
-        <h1 class="name">GOLDA STEPHE<span class="initials"> G S</span></h1>
-        <p class="tagline">ECE student from Chennai exploring <strong>VLSI</strong>, <strong>full stack development</strong> and the space where hardware meets software.</p>
-        <div class="hero-btns">
-          <a href="#projects" class="btn">View My Work <i class="fa-solid fa-arrow-down"></i></a>
-        </div>
-      </div>
-      <div class="photo-wrap">
-        <div class="photo-bg"></div>
-        <div class="photo-frame"><img src="me.jpg" alt="Golda Stephe"></div>
-        <!-- ✏️ EDIT the caption (keep it short) -->
-        <div class="sticker">
-          <b>Curious mind,</b>
-          <span>tinkering with grace</span>
-        </div>
-      </div>
+    <span class="loc"><i class="fa-solid fa-location-dot"></i> Chennai, India</span>
+    <div class="idfoot">
+      <a class="rs" href="resume.pdf" download>Resume <i class="fa-solid fa-download"></i></a>
+      <a class="take" href="#about">Take me in <span><i class="fa-solid fa-arrow-right"></i></span></a>
     </div>
-  </header>
+  </div></div></header>
 
-  <!-- ===== ABOUT ===== -->
-  <section id="about" class="section alt">
-    <div class="wrap about-grid reveal">
-      <div>
-        <h2 class="title big">About <em>me.</em></h2>
-        <p class="lead">From transistor to browser.</p>
-        <p>I'm a second-year Electronics and Communication Engineering student at St. Joseph's Institute of Technology, Chennai, growing as a full stack developer while building a strong base in problem solving and DSA.</p>
-        <p>I'm fascinated by understanding how things work, from tiny transistors to complex computing systems. This curiosity draws me towards VLSI and the fascinating world of hardware design. I'm also passionate about learning software engineering and cloud computing, exploring web and full-stack development to transform ideas into impactful digital experiences.</p>
-      </div>
-      <div class="about-side">
-        <div class="box fill">
-          <span class="label">Currently</span>
-          <h3>Second Year<br>Student</h3>
-          <p>St. Joseph's Institute of Technology, OMR, Chennai</p>
-        </div>
-        <div class="box line">
-          <span class="label">Interests</span>
-          <div class="tags">
-            <span>VLSI</span><span>Full Stack Development</span><span>Cloud computing</span>
-            <span>Problem Solving</span><span>DSA</span><span>Java</span><span>IoT &amp; Sensors</span>
-          </div>
-        </div>
-      </div>
+<section id="about" class="sec"><div class="board rv">
+  <h2 class="h">About <em>me.</em></h2>
+  <div class="ab">
+    <div class="txt">
+      <p>I'm a second-year Electronics and Communication Engineering student at St. Joseph's Institute of Technology, Chennai, growing as a software developer while building a strong foundation in problem-solving and DSA.</p>
+      <p>I'm fascinated by understanding how things work, from tiny transistors to complex computing systems. This curiosity draws me towards VLSI and the fascinating world of hardware design. I'm also passionate about exploring cloud computing and software engineering, alongside full-stack development, to transform ideas into impactful digital experiences.</p>
     </div>
-  </section>
-
-  <!-- ===== SKILLS ===== -->
-  <section id="skills" class="section">
-    <div class="wrap">
-      <h2 class="title">Skills &amp; <em>expertise.</em></h2>
-      <div class="skills-grid reveal">
-        <div class="box fill skill">
-          <span class="num">01</span><span class="label">Builder</span>
-          <h3>Full Stack Development</h3>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
-        </div>
-        <div class="box line skill">
-          <span class="num">02</span><span class="label">Engineer</span>
-          <h3>VLSI &amp; Electronics</h3>
-          <div class="tags"><span>Verilog HDL</span><span>Digital Electronics</span><span>IoT &amp; Sensors</span><span>ESP32</span><span>Arduino</span></div>
-        </div>
-        <div class="box fill skill">
-          <span class="num">03</span><span class="label">Coder</span>
-          <h3>Programming</h3>
-          <div class="tags"><span>Java</span><span>C</span><span>C++</span><span>Python</span><span>SQL</span><span>DSA</span></div>
-        </div>
-        <div class="box line skill">
-          <span class="num">04</span><span class="label">Toolkit</span>
-          <h3>Tools</h3>
-          <div class="tags"><span>GitHub</span><span>VS Code</span><span>EDA Playground</span><span>Arduino IDE</span><span>MS Office</span></div>
-        </div>
-        <div class="box fill skill">
-          <span class="num">05</span><span class="label">Evolving</span>
-          <h3>Currently Learning</h3>
-          <div class="tags"><span>AWS</span><span>Microsoft Azure</span><span>Agentic AI</span></div>
-        </div>
-      </div>
+    <div class="note">
+      <span class="lab">Interests</span>
+      <div class="tags int"><span>Software Development</span><span>Cloud Computing</span><span>VLSI Design</span><span>Full Stack Development</span><span>Java</span><span>Problem Solving</span><span>DSA</span></div>
+      <span class="lab">Hobbies</span>
+      <div class="tags hob"><span>Crochet</span><span>Sudoku</span><span>Dance</span><span>Chess</span><span>Pencil Sketch</span></div>
     </div>
-  </section>
+  </div>
+</div></section>
 
-  <!-- ===== JOURNEY ===== -->
-  <section id="journey" class="section alt">
-    <div class="wrap">
-      <h2 class="title">Learning. <em>Building.</em> Growing.</h2>
-      <div class="journey-grid reveal">
-        <div>
-          <span class="label">Education</span>
-          <ul class="list">
-            <!-- ✏️ EDIT school names -->
-            <li><small>Graduating 2029</small><b>B.E. Electronics &amp; Communication Engineering</b><span>St. Joseph's Institute of Technology, Chennai</span></li>
-            <li><small>Completed 2025</small><b>Higher Secondary (HSC)</b><span>St Joseph's Matriculation Higher Secondary School, Chennai</span></li>
-            <li><small>Completed 2023</small><b>Secondary School (SSLC)</b><span>St Joseph's Matriculation Higher Secondary School, Chennai</span></li>
-          </ul>
-        </div>
-        <div>
-          <span class="label">Certifications</span>
-          <div class="cert-cols">
-            <!-- ✏️ EDIT: verify names/issuers. Copy an <li> to add more -->
-            <ul class="list">
-              <li><b>Semiconductor Fabrication 101</b><span>Purdue · UT Austin · Intel</span></li>
-              <li><b>Verilog HDL Masterclass</b><span>Udemy</span></li>
-              <li><b>Design Thinking</b><span>NPTEL</span></li>
-            </ul>
-            <ul class="list">
-              <li><b>SQL (Basic)</b><span>HackerRank</span></li>
-              <li><b>VLSI Soc</b><span>Maven Silicon</span></li>
-              <li><b>C, C++, Python, Java, HTML</b><span>Cyber Soft Solutions</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="skills" class="sec"><div class="board rv">
+  <h2 class="h">Skills &amp; <em>expertise.</em></h2>
+  <div class="sk" id="skillGrid"></div>
+</div></section>
 
-  <!-- ===== PROJECTS ===== -->
-  <section id="projects" class="section">
-    <div class="wrap">
-      <h2 class="title">Projects that <em>matter.</em></h2>
-      <div class="project-grid reveal" id="project-list"></div>
-      <a href="https://github.com/gsgolda-bot" target="_blank" rel="noopener" class="btn ghost see-more">See all on GitHub <i class="fa-brands fa-github"></i></a>
-    </div>
-  </section>
+<section id="journey" class="sec"><div class="board rv">
+  <h2 class="h">Learning. <em>Building.</em> Growing.</h2>
+  <div class="jg">
+    <div><span class="lab">Education</span><ul class="li">
+      <li><small>Graduating 2029&nbsp;-&nbsp;<strong>9.3 CGPA</strong></small><b>B.E. Electronics &amp; Communication Engineering</b><span>St. Joseph's Institute of Technology, Chennai</span></li>
+      <li><small>Completed 2025&nbsp;-&nbsp;<strong>90%</strong></small><b>Higher Secondary (HSC)</b><span>St. Joseph's Matriculation Higher Secondary School, Chennai</span></li>
+      <li><small>Completed 2023&nbsp;-&nbsp;<strong>89%</strong></small><b>Secondary School (SSLC)</b><span>St. Joseph's Matriculation Higher Secondary School, Chennai</span></li></ul></div>
+    <div><span class="lab">Certifications</span><div class="cc">
+      <ul class="li"><li><b>Semiconductor Fabrication 101</b><span>Purdue · UT Austin · Intel</span></li><li><b>Verilog HDL Masterclass</b><span>Udemy</span></li><li><b>Design Thinking</b><span>NPTEL</span></li></ul>
+      <ul class="li"><li><b>Java, SQL (Basic)</b><span>HackerRank</span></li><li><b>VLSI SoC</b><span>Maven Silicon</span></li><li><b>C, C++, Python, Java, HTML</b><span>Cyber Soft Solutions</span></li></ul></div></div>
+  </div>
+</div></section>
 
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section alt">
-    <div class="wrap">
-      <h2 class="title">Let's <em>talk.</em></h2>
-      <div class="contact-grid reveal">
-        <div class="info">
-          <p>Got an opportunity, or want to build something together? Reach out or send me a message.</p>
-          <!-- ✏️ EDIT email, phone, links -->
-          <a href="mailto:gsgolda@gmail.com"><i class="fa-solid fa-envelope"></i> gsgolda@gmail.com</a>
-          <div class="social">
-            <a href="https://github.com/gsgolda-bot" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/golda-stephe-g-s-163581381/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          </div>
-          <div class="resume-box">
-            <a href="Golda_Stephe_Resume.pdf" download class="btn">Download Resume <i class="fa-solid fa-download"></i></a>
-          </div>
-        </div>
-        <form id="contact-form" class="form">
-          <input type="text" id="name" placeholder="Your Name" required maxlength="100">
-          <input type="email" id="email" placeholder="Your Email" required maxlength="150">
-          <textarea id="message" rows="6" placeholder="Your Message" required maxlength="1500"></textarea>
-          <button type="submit" class="btn" id="send-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
-          <p id="form-status"></p>
-        </form>
-      </div>
-    </div>
-  </section>
+<section id="projects" class="sec"><div class="board rv">
+  <h2 class="h">Projects that <em>matter.</em></h2>
+  <div class="pgrid" id="project-list"></div>
+</div></section>
 
-  <footer class="footer">
-    <p>© 2026 Golda Stephe. All rights reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<section id="contact" class="sec"><div class="board rv ct">
+  <h2 class="big">Got an opportunity, or want to build something <em>together?</em></h2>
+  <p class="quote">Let's Connect !</p>
+  <div class="icons">
+    <a href="mailto:gsgolda@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://linkedin.com/in/golda-stephe-g-s-163581381" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    <a href="https://github.com/gsgolda-bot" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+  </div>
+  <p class="foot">© 2026 Golda Stephe</p>
+</div></section>
+<script src="script.js"></script>
+</body></html>
