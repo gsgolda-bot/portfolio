@@ -16,16 +16,16 @@ const projects = [
     title: "MediMind",
     type: "IoT · Hackathon",
     description: "Smart IoT medicine dispenser built at Blaze a Trail 3.0. Sends timed reminders and logs doses to improve medication adherence. Selected for startup incubation.",
-    techStack: "NodeMCU ESP8266, Blynk IoT, Google Sheets",
+    techStack: "NodeMCU ESP8266, C++, Arduino IDE, Blynk IoT",
     githubLink: "https://github.com/gsgolda-bot/MediMind.git",
     liveLink: "",
     order: 1
   },
   {
-    title: "LPG Leak Detector",
+    title: "Smart Gas Detector",
     type: "IoT · Mini Project",
     description: "Safety system that monitors gas, sounds an alarm and automatically closes the cylinder valve. Built for household and industrial use.",
-    techStack: "Arduino, MQ-2 Gas Sensor, C++",
+    techStack: "Arduino Uno, C++, Servo Motor, MQ-2",
     githubLink: "https://github.com/gsgolda-bot/LPG-gas-detector.git",
     liveLink: "",
     order: 2
@@ -34,7 +34,7 @@ const projects = [
     title: "4-bit ALU",
     type: "VLSI · Verilog",
     description: "4-bit ALU with 16 operations and 4 status flags, designed and simulated in Verilog HDL with a self-checking testbench.",
-    techStack: "Verilog HDL, EDA Playground",
+    techStack: "Verilog HDL, Icarus Verilog, Testbench Simulation",
     githubLink: "https://github.com/gsgolda-bot/4-bit-ALU-Verilog.git",
     liveLink: "",
     order: 3
